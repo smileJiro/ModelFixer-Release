@@ -11,6 +11,8 @@ Tripo로 모델을 뽑다 보면 다 좋은데 꼭 어딘가 틈이 벌어지거
 
 그래서 직접 만들었습니다. 다시 뽑지 않고, 토큰도 쓰지 않고, 내 PC에서 몇 번 클릭해 고치면 됩니다.
 
+다만 아직 개발 초기라 모든 문제를 완벽하게 해결하지는 못합니다. 부족한 부분은 점차 개선할 예정입니다.
+
 ## 내려받기
 
 1. [최신 버전](https://github.com/smileJiro/ModelFixer-Release/releases/latest)에서 `ModelFixer-….zip`을 받습니다.
